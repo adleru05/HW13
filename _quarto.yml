@@ -3,12 +3,13 @@ project:
   output-dir: docs
 
 website:
-  title: "HW13"
+  title: "Adler Unruh"
   navbar:
     left:
       - href: index.qmd
         text: Home
       - about.qmd
+      - Favorites.qmd
 
 format:
   html:
