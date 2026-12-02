@@ -3,19 +3,22 @@ project:
   output-dir: docs
 
 website:
-  title: "Adler Unruh"
+  title: "HW 13"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - Intriguing Images.qmd
       - Favorites.qmd
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: Morph
+    mainfont: "Times New Roman"
+    fontsize: 1.5rem
+    fontcolor: "#191970"
+    linkcolor: "#ff33f0"
+    monofont: courier new
     css: styles.css
     toc: true
 

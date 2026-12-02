@@ -1,19 +1,5 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "HW13",
-    "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
-  },
-  {
     "objectID": "Favorites.html",
     "href": "Favorites.html",
     "title": "Favorites",
@@ -33,5 +19,19 @@
     "title": "Favorites",
     "section": "Favorite characters from the Lord of the Rings movies",
     "text": "Favorite characters from the Lord of the Rings movies\n\nSamwise Gamgee\nGimli\nGollum"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "HW13",
+    "section": "",
+    "text": "These are cute dogs\n\n\n\nThese dogs are awesome\n\n\nPlease hire me\n \n  \n   \n  \n    \n     Email\n  \n  \n    \n     GitHub\n  \n  \n    \n     YouTube\n  \n  \n    \n     resume"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
   }
 ]
